@@ -1,0 +1,1 @@
+{"statusCode": 200, "headers": {"Content-Type": "application/json"}, "body": "{\"message\": \"Hello from Lambda Function URL!\", \"trigger_source\": \"MANUAL_INVOKE\", \"parsed_data\": {\"test\": \"direct\"}, \"function_version\": \"$LATEST\", \"request_id\": \"f08eb93f-cd1e-4c39-b67e-1f4d6ccbf382\"}"}

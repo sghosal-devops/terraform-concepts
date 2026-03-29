@@ -22,8 +22,8 @@ terraform {
 # The AWS provider tells Terraform HOW to talk to AWS.
 # It uses your local AWS CLI credentials (~/.aws/credentials) by default.
 provider "aws" {
-  region  = var.aws_region  # ap-south-1 (Mumbai) - defined in variables.tf
-  profile = "devops-readonly"  # AWS SSO profile from ~/.aws/config
+  region  = var.aws_region
+  profile = "temp-test"
 }
 
 # =============================================================================

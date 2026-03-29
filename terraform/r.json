@@ -1,0 +1,1 @@
+{"statusCode": 200, "headers": {"Content-Type": "application/json"}, "body": "{\"feature\": \"cold_start\", \"invocation_count\": 5, \"container_uptime_seconds\": 393.72, \"is_cold_start\": false, \"tip\": \"Put DB connections at module level to avoid reconnecting on every invocation\"}"}

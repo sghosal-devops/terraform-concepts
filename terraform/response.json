@@ -1,1 +1,1 @@
-{"statusCode": 200, "body": "{\"trigger_source\": \"SQS\", \"parsed_data\": {\"messages\": [{\"message_id\": \"abc-123\", \"body\": \"{\\\"order_id\\\": 42}\"}], \"count\": 1}, \"function_version\": \"$LATEST\", \"request_id\": \"d58154d3-89c9-4da7-b928-de7e4834a768\"}"}
+{"statusCode": 200, "headers": {"Content-Type": "application/json"}, "body": "{\"message\": \"Hello from Lambda Function URL!\", \"trigger_source\": \"MANUAL_INVOKE\", \"parsed_data\": {}, \"function_version\": \"2\", \"request_id\": \"48dbbc9f-1b1b-4728-affe-670533c5545d\"}"}

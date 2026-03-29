@@ -20,8 +20,8 @@ output "lambda_alias_arn" {
 }
 
 output "lambda_invoke_arn" {
-  description = "ARN used by API Gateway to invoke this Lambda"
-  value       = aws_lambda_function.main.invoke_arn
+  description = "ARN used by API Gateway to invoke this Lambda (via alias)"
+  value       = aws_lambda_alias.live.invoke_arn
 }
 
 output "lambda_role_arn" {
