@@ -1,0 +1,1 @@
+{"statusCode": 200, "body": "{\"trigger_source\": \"SQS\", \"parsed_data\": {\"messages\": [{\"message_id\": \"abc-123\", \"body\": \"{\\\"order_id\\\": 42}\"}], \"count\": 1}, \"function_version\": \"$LATEST\", \"request_id\": \"d58154d3-89c9-4da7-b928-de7e4834a768\"}"}
